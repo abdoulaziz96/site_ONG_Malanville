@@ -5611,21 +5611,72 @@ img {
   }
 }
 
-/* Force l'affichage du sélecteur Google */
-#google_translate_element {
-    display: block !important;
-    min-width: 150px !important;
-    min-height: 40px !important;
-    z-index: 9999 !important;
-    position: relative;
+
+/* Google Translate - version propre */
+.lang-switcher {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
 }
 
-/* Supprime la barre d'outils Google en haut qui déplace tout le site */
-.goog-te-banner-frame.skiptranslate {
-    display: none !important;
+.lang-label {
+  font-weight: 600;
+  color: #333;
 }
-body {
-    top: 0px !important;
+
+/* Masquer le logo Google */
+.goog-logo-link,
+.goog-te-gadget span {
+  display: none !important;
 }
+
+.goog-te-gadget {
+  font-size: 0 !important;
+}
+
+/* Style du select */
+.goog-te-combo {
+  border-radius: 20px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Cache le texte "Powered by Google" */
+.goog-logo-link,
+.goog-te-gadget span {
+  display: none !important;
+}
+
+/* Supprime l'espace inutile */
+.goog-te-gadget {
+  font-size: 0 !important;
+}
+
+/* Style du select */
+.goog-te-combo {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .lang-switcher {
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  .goog-te-combo {
+    width: 100%;
+  }
+}
+
+
 
 

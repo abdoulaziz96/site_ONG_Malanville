@@ -25,6 +25,11 @@
         <img src="assets/img/photo/logo.jpg" alt="Logo ONG">
         <h1 class="sitename">O - C - S</h1>
       </a>
+      <div class="lang-switcher">
+        <span class="lang-label">Langue 🌍</span>
+        <div id="google_translate_element"></div>
+      </div>
+
 
       <!-- Navigation -->
       <nav id="navmenu" class="navmenu">

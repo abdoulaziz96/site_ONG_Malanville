@@ -545,9 +545,11 @@
                 <span><strong>Secrétaire  Général</strong></span>
                 <span>Prédicateur, enseignant , diplômé de l'Université d'Abomey-Calavi, Faculté de la Charia.</span>
                 <div class="social">
-                  <a href=""><i class="bi bi-facebook"></i></a>
-                  <a href=""><i class="bi bi-instagram"></i></a>
-                  <a href=""><i class="bi bi-linkedin"></i></a>
+                  <a href="https://www.facebook.com/ أبونجاة شرف" target="_blank"><i class="bi bi-facebook"></i></a>
+                  <a href="https://www.tiktok.com/@saka_sarafa" target="_blank" rel="noopener noreferrer">
+                             TikTok
+                </a>
+                  <a href="https://wa.me/2290196501248" target="_blank"><i class="bi bi-whatsapp"></i></a>
                 </div>
               </div>
             </div>
@@ -642,6 +644,27 @@
 
 
 
+<!-- Google Translate -->
+<div id="google_translate_element"></div>
+
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'fr',
+        includedLanguages: 'fr,ar,en',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+
+<script type="text/javascript" 
+  src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
+<?php echo "Site OCS OK"; ?>
 
 
 </body>
